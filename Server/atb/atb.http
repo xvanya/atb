@@ -1,0 +1,6 @@
+@atb_HostAddress = http://localhost:5053
+
+GET {{atb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
